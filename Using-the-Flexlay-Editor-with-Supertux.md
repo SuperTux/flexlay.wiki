@@ -20,7 +20,8 @@ And finally
 * ``python3 supertux-editor`` (Runs the editor)
 
 To run the editor.
-Please correct me if this is incorrect.
+
+Please create an issue or change it if it's incorrect.
 
 ## Mac Users
 
