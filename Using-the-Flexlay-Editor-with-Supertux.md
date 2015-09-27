@@ -1,5 +1,5 @@
 Currently this is very limited as very little work has been done to make the process easy for newer users.
-##Git + Linux Users:
+##Linux Users:
 Things you need:
 
 1. Python 3
@@ -10,11 +10,15 @@ Ubuntu based linux users can type:
 
 to get those things.
 
-Then if you've got git:
+#If you've got git:
 * ``git clone <url>`` (<url> should probably be https://github.com/SuperTux/flexlay.git)
 * ``cd flexlay``
 * ``git fetch origin``
 * ``git checkout develop``
+
+#If you don't have git:
+* Download [this](https://github.com/SuperTux/flexlay/archive/develop.zip)
+* Unzip and go into to the directory
 
 And finally
 * ``python3 supertux-editor`` (Runs the editor)
