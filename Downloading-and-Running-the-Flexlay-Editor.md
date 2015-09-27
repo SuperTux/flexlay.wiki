@@ -1,4 +1,4 @@
-Currently this is very limited as very little work has been done to make the process easy for newer users.
+At the moment this is ineffably unstable, so you might as well not bother.
 ##Linux Users:
 Things you need:
 
