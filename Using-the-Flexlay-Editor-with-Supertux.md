@@ -10,13 +10,13 @@ Ubuntu based linux users can type:
 
 to get those things.
 
-#If you've got git:
+###If you've got git:
 * ``git clone <url>`` (<url> should probably be https://github.com/SuperTux/flexlay.git)
 * ``cd flexlay``
 * ``git fetch origin``
 * ``git checkout develop``
 
-#If you don't have git:
+###If you don't have git:
 * Download [this](https://github.com/SuperTux/flexlay/archive/develop.zip)
 * Unzip and go into to the directory
 
