@@ -1,8 +1,8 @@
 Currently this is very limited as very little work has been done to make the process easy for newer users.
 ##Git + Linux Users:
 Things you need:
-PyQt4 for Python 3,
-Python 3
+1. Python 3
+2. PyQt4 for Python 3,
 Ubuntu based linux users can type:
 * ``sudo apt-get install python3 python3-pyqt4``
 
