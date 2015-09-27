@@ -1,5 +1,5 @@
 Currently this is very limited as very little work has been done to make the process easy for newer users.
-Git + Linux Users:
+##Git + Linux Users:
 Things you need:
 PyQt4 for Python 3,
 Python 3
@@ -19,3 +19,7 @@ And finally
 
 To run the editor.
 Please correct me if this is incorrect.
+
+## Mac Users
+
+## Windose Users
