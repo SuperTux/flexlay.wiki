@@ -1,0 +1,17 @@
+Currently this is very limited as very little work has been done to make the process easy for newer users.
+Git + Linux Users:
+Things you need:
+PyQt4 for Python 3,
+Python 3
+Ubuntu based linux users can type:
+``sudo apt-get install python3 python3-pyqt4``
+to get those things.
+Then if you've got git:
+``
+git clone <url>
+cd flexlay
+git fetch origin
+git checkout develop
+python3 supertux-editor
+``
+Please correct me if this is incorrect.
