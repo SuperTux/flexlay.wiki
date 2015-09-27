@@ -8,10 +8,10 @@ Ubuntu based linux users can type:
 to get those things.
 Then if you've got git:
 ``
-git clone <url>
-cd flexlay
-git fetch origin
-git checkout develop
-python3 supertux-editor
+    git clone <url>
+    cd flexlay
+    git fetch origin
+    git checkout develop
+    python3 supertux-editor
 ``
 Please correct me if this is incorrect.
