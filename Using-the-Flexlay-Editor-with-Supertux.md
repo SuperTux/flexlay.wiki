@@ -9,13 +9,13 @@ Ubuntu based linux users can type:
 to get those things.
 
 Then if you've got git:
-* ``git clone <url>``
+* ``git clone <url>`` (<url> should probably be https://github.com/SuperTux/flexlay.git)
 * ``cd flexlay``
 * ``git fetch origin``
 * ``git checkout develop``
 
 And finally
-* ``python3 supertux-editor``
+* ``python3 supertux-editor`` (Runs the editor)
 
-To run the editor
+To run the editor.
 Please correct me if this is incorrect.
