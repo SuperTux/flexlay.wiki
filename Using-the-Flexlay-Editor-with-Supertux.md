@@ -21,7 +21,7 @@ And finally
 
 To run the editor.
 
-Please create an issue or change it if it's incorrect.
+Please create an issue or change this if it's incorrect.
 
 ## Mac Users
 
