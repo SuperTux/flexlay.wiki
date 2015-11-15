@@ -23,6 +23,8 @@ to get those things.
 And finally
 * ``python3 supertux-editor`` (Runs the editor)
 
+Note: By binary, the program means the usr/games/supertux2.
+
 To run the editor.
 
 Please create an issue or change this if it's incorrect.
